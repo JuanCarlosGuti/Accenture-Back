@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: franchise-api-test
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/testdb
+
+logging:
+  level:
+    com.accenture.franchise: DEBUG

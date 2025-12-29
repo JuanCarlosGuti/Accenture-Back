@@ -1,0 +1,15 @@
+# Valores de ejemplo para el entorno de desarrollo
+# Copiar a terraform.tfvars y ajustar según sea necesario
+
+aws_region           = "us-east-1"
+environment          = "dev"
+project_name         = "franchise-api"
+vpc_cidr             = "10.0.0.0/16"
+availability_zones   = ["us-east-1a", "us-east-1b"]
+container_port       = 8080
+container_cpu        = 256
+container_memory     = 512
+desired_count        = 2
+docdb_instance_class = "db.t3.medium"
+docdb_master_username = "admin"
+docdb_master_password = "ChangeThisPassword123!"
